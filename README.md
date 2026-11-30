@@ -91,13 +91,6 @@ I care about the whole pipeline: clean data → sound analysis → clear communi
       <img src="https://github-stats-extended.vercel.app/api/top-langs?username=kovacikostanca&show_icons=true&locale=en&layout=compact&theme=vision-friendly-dark" alt="Top Languages" />
     </td>
   </tr>
-  <tr>
-    <td align="center" colspan="2">
-      <p align="center">
-        <img src="https://github-readme-activity-graph.vercel.app/graph?username=kovacikostanca&theme=react-dark" alt="Activity Graph" />
-      </p>    
-    </td>
-  </tr>
 </table>
 
 ---
