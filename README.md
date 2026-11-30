@@ -93,7 +93,9 @@ I care about the whole pipeline: clean data → sound analysis → clear communi
   </tr>
   <tr>
     <td align="center" colspan="2">
-      <img src="https://github-readme-activity-graph.vercel.app/graph?username=kovacikostanca&theme=react-dark" alt="Activity Graph" />
+      <p align="center">
+        <img src="https://github-readme-activity-graph.vercel.app/graph?username=kovacikostanca&theme=react-dark" alt="Activity Graph" />
+      </p>    
     </td>
   </tr>
 </table>
